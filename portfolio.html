@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LetDem Smart® - Portafolio de Servicios</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @media print {
+            body { margin: 0; padding: 0; }
+            .no-print { display: none !important; }
+            .page-break { page-break-before: always; }
+        }
+    </style>
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Portafolio de servicios de LetDem Smart®, consultora especializada en soluciones informáticas y ciberseguridad.">
+    <meta name="keywords" content="portafolio, servicios, LetDem Smart, ciberseguridad, consultoría, soluciones informáticas">
+    <meta name="author" content="LetDem Smart">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://letdemsmart.com/portfolio">
+    <meta property="og:title" content="LetDem Smart® - Portafolio de Servicios">
+    <meta property="og:description" content="Portafolio de servicios de LetDem Smart®, consultora especializada en soluciones informáticas y ciberseguridad.">
+    <meta property="og:image" content="/android-icon-192x192.png">
+    <meta property="og:url" content="https://letdemsmart.com/portfolio">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="LetDem Smart® - Portafolio de Servicios">
+    <meta name="twitter:description" content="Portafolio de servicios de LetDem Smart®, consultora especializada en soluciones informáticas y ciberseguridad.">
+    <meta name="twitter:image" content="/android-icon-192x192.png">
+</head>
+<body>
+    <nav class="navbar no-print">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link letdem-logo" data-i18n="nav.logo">LetDem Smart<sup>®</sup></a>
+                </li>
+                <li class="nav-item language-switcher">
+                    <span class="flag" onclick="setLanguage('es')" title="Español">🇪🇸</span>
+                    <span class="flag" onclick="setLanguage('en')" title="English">🇬🇧</span>
+                    <span class="flag" onclick="setLanguage('fr')" title="Français">🇫🇷</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero portfolio-hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero.title">LetDem Smart<sup>®</sup></h1>
+            <p class="hero-subtitle" data-i18n="portfolio.subtitle">
+                ¿Quiénes somos?
+            </p>
+            <p class="hero-description" style="margin-bottom: 1rem !important;" data-i18n="portfolio.description1">
+                Consultora especializada en soluciones informáticas
+                con enfoque en ciberseguridad
+            </p>
+            <p class="hero-description" style="margin-bottom: 0 !important;" data-i18n="portfolio.description2">
+                Con más de 10 años de experiencia implementando soluciones tecnológicas seguras,
+                somos especialistas en transformación digital con ciberseguridad como pilar fundamental.
+                Nuestro expertise combina innovación técnica con visión estratégica empresarial.
+            </p>
+        </div>
+        
+        <!-- Animated background -->
+        <div class="waves-container">
+            <canvas id="portfolioCanvas"></canvas>
+        </div>
+
+        <!-- Stats section -->
+        <div class="client-logos">
+            <div class="logos-grid">
+                <div class="logo-item">
+                    <i class="fas fa-trophy"></i>
+                    <span>500+ Proyectos</span>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>25+ Países</span>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-star"></i>
+                    <span>98% Satisfacción</span>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-users"></i>
+                    <span>Multinacionales</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust section -->
+        <div class="trust-section">
+            <p class="trust-title">Transformando el futuro digital de empresas líderes mundialmente.</p>
+            <p class="trust-description">
+                Desde startups innovadoras hasta corporaciones Fortune 500,<br>
+                nuestras soluciones impulsan el crecimiento y la eficiencia.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services page-break">
+        <div class="services-container">
+            <div class="services-intro">
+                <h2 class="services-title">
+                    Nuestros<br>
+                    Servicios Especializados
+                </h2>
+                <p class="services-description">
+                    Soluciones integrales que transforman tu negocio<br>
+                    con tecnología de vanguardia y expertise comprobado.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="service-title">Data e IA</h3>
+                    <p class="service-description">
+                        Expertos en análisis predictivo y<br>
+                        automatización inteligente que<br>
+                        revolucionan la toma de decisiones.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title">Ciberseguridad</h3>
+                    <p class="service-description">
+                        Protección integral contra amenazas<br>
+                        digitales con tecnología de última<br>
+                        generación y monitoreo 24/7.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3 class="service-title">Fintech</h3>
+                    <p class="service-description">
+                        Sistemas de pago más eficientes e<br>
+                        innovadores que procesan millones<br>
+                        de transacciones diariamente.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Desarrollo de Sistemas</h3>
+                    <p class="service-description">
+                        Arquitecturas escalables y robustas<br>
+                        que crecen con tu negocio y<br>
+                        garantizan máximo rendimiento.
+                    </p>
+                </div>
+
+                 <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="service-title">Soporte 24/7</h3>
+                    <p class="service-description">
+                        Soporte prioritario e inmediato para tu tranquilidad
+                    </p>
+                </div>
+
+                 <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield"></i>
+                    </div>
+                    <h3 class="service-title">Satisfacción total</h3>
+                    <p class="service-description">
+                        Te ofrecemos nuestra garantia de satisfacción total
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data e IA Detail -->
+    <section class="featured-cards page-break">
+        <div class="cards-container">
+            <div class="featured-card">
+                <div class="card-content">
+                    <h3 class="card-title">Data e Inteligencia Artificial</h3>
+                    <p class="card-subtitle">Expertos en análisis predictivo y automatización inteligente</p>
+                    <div class="card-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Machine Learning y Deep Learning</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Análisis Predictivo Avanzado</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Procesamiento de Lenguaje Natural</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Computer Vision y Reconocimiento</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Automatización de Procesos (RPA)</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Big Data Analytics en Tiempo Real</span>
+                        </div>
+                    </div>
+                    <div class="card-stats">
+                        <div class="stat">
+                            <span class="stat-number">40%</span>
+                            <span class="stat-label">Reducción de costos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">85%</span>
+                            <span class="stat-label">Precisión predictiva</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">60%</span>
+                            <span class="stat-label">Eficiencia mejorada</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="public/images/portfolio-data-ai.png" alt="Data e IA - Análisis avanzado con inteligencia artificial" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ciberseguridad Detail -->
+    <section class="featured-cards">
+        <div class="cards-container">
+            <div class="featured-card reverse">
+                <div class="card-content">
+                    <h3 class="card-title">Ciberseguridad y Ciberdefensa</h3>
+                    <p class="card-subtitle">Expertos en protección integral contra amenazas digitales</p>
+                    <div class="card-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Evaluación de Vulnerabilidades</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Penetration Testing Avanzado</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>SOC (Security Operations Center)</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Incident Response y Forense</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Compliance y Auditorías</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Threat Intelligence</span>
+                        </div>
+                    </div>
+                    <div class="card-stats">
+                        <div class="stat">
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">Uptime garantizado</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Monitoreo continuo</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0</span>
+                            <span class="stat-label">Brechas de seguridad</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="public/images/portfolio-cybersecurity.png" alt="Ciberseguridad - Centro de operaciones de seguridad avanzado" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fintech Detail -->
+    <section class="featured-cards page-break">
+        <div class="cards-container">
+            <div class="featured-card">
+                <div class="card-content">
+                    <h3 class="card-title">Fintech Solutions</h3>
+                    <p class="card-subtitle">Expertos en sistemas de pago más eficientes e innovadores</p>
+                    <div class="card-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Sistemas de Pago Digitales</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Aplicaciones Móviles Bancarias</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Blockchain y Criptomonedas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Open Banking APIs</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Robo-Advisors Inteligentes</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>RegTech Solutions</span>
+                        </div>
+                    </div>
+                    <div class="card-stats">
+                        <div class="stat">
+                            <span class="stat-number">70%</span>
+                            <span class="stat-label">Reducción tiempos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2M+</span>
+                            <span class="stat-label">Transacciones diarias</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">Nuevos mercados</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="public/images/portfolio-fintech.png" alt="Fintech - Plataforma de pagos digitales avanzada" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desarrollo de Sistemas Detail -->
+    <section class="featured-cards">
+        <div class="cards-container">
+            <div class="featured-card reverse">
+                <div class="card-content">
+                    <h3 class="card-title">Desarrollo de Sistemas</h3>
+                    <p class="card-subtitle">Expertos en arquitecturas escalables y robustas</p>
+                    <div class="card-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Arquitectura de Microservicios</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Aplicaciones Web Progresivas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>APIs RESTful y GraphQL</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>DevOps y CI/CD</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Cloud Native Development</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Legacy System Modernization</span>
+                        </div>
+                    </div>
+                    <div class="card-stats">
+                        <div class="stat">
+                            <span class="stat-number">50%</span>
+                            <span class="stat-label">Tiempo desarrollo</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">Disponibilidad</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10x</span>
+                            <span class="stat-label">Escalabilidad</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="public/images/portfolio-development.png" alt="Desarrollo - Arquitectura de sistemas modernos" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="philosophy page-break">
+        <div class="philosophy-container">
+            <div class="philosophy-header">
+                <h2 class="philosophy-title">Tecnologías de Vanguardia</h2>
+                <h3 class="philosophy-subtitle">
+                    Stack tecnológico que<br>
+                    impulsa la innovación
+                </h3>
+                <p class="philosophy-intro">
+                    Utilizamos las tecnologías más avanzadas y probadas del mercado para garantizar<br>
+                    soluciones robustas, escalables y de alto rendimiento que se adaptan a las necesidades<br>
+                    específicas de cada cliente y proyecto.
+                </p>
+            </div>
+
+            <div class="philosophy-content">
+                <div class="philosophy-image">
+                    <img src="public/images/portfolio-technologies.png" alt="Tecnologías - Stack tecnológico avanzado" />
+                </div>
+                
+                <div class="philosophy-features">
+                    <h4 class="features-title">TECNOLOGÍAS QUE DOMINAMOS</h4>
+                    
+                    <div class="tech-categories">
+                        <div class="tech-category">
+                            <h5>Inteligencia Artificial</h5>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">TensorFlow</span>
+                                <span class="tech-tag">PyTorch</span>
+                                <span class="tech-tag">Apache Spark</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h5>Desarrollo Web</h5>
+                            <div class="tech-tags">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Angular</span>
+                                <span class="tech-tag">Vue.js</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h5>Cloud & DevOps</h5>
+                            <div class="tech-tags">
+                                <span class="tech-tag">AWS</span>
+                                <span class="tech-tag">Azure</span>
+                                <span class="tech-tag">Kubernetes</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h5>Seguridad</h5>
+                            <div class="tech-tags">
+                                <span class="tech-tag">ISO 27001</span>
+                                <span class="tech-tag">OWASP</span>
+                                <span class="tech-tag">Fortinet</span>
+                                <span class="tech-tag">CrowdStrike</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+     
+    <!--
+    <section class="testimonials">
+        <div class="testimonials-container">
+            <div class="testimonials-header">
+                <p class="testimonials-label">// CASOS DE ÉXITO</p>
+                <h2 class="testimonials-title">
+                    Multinacionales que confían<br>
+                    en nuestras soluciones
+                </h2>
+            </div>
+
+            <div class="testimonials-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-track" id="portfolioCarouselTrack">
+                        <div class="testimonial-slide active">
+                      
+                            <p class="testimonial-text">
+                                "LetDem Smart transformó completamente nuestros procesos de pago. Hemos reducido los tiempos de procesamiento en un 70% y procesamos más de 2 millones de transacciones diarias sin interrupciones."
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>María González</h4>
+                                <p>CTO, InvestPro Digital</p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+      
+                            <p class="testimonial-text">
+                                "La implementación de sus sistemas nos permitió expandirnos a 15 nuevos mercados en tiempo récord. La escalabilidad y seguridad de su plataforma superó todas nuestras expectativas."
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>Carlos Mendoza</h4>
+                                <p>Director de Innovación, FinanceCore Solutions</p>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+             
+                            <p class="testimonial-text">
+                                "Gracias a LetDem Smart, implementamos sistemas de IA que mejoraron nuestra precisión predictiva en un 85%. Su soporte técnico es excepcional y la integración fue sorprendentemente sencilla."
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>Ana Rodríguez</h4>
+                                <p>VP de Tecnología, TechBank Internationa</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-counter">
+                        <span id="portfolioCurrentSlide">1</span> de <span id="portfolioTotalSlides">3</span> //
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-next" id="portfolioNextBtn">
+                        Siguiente <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="carousel-btn carousel-prev" id="portfolioPrevBtn">
+                        <i class="fas fa-arrow-left"></i> Anterior
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>-->
+
+    <!-- Contact Section -->
+    <section class="contact-section page-break">
+        <div class="contact-container">
+            <div class="contact-header">
+                <h2 class="contact-title">Contacto</h2>
+                <p class="contact-subtitle">
+                    Transformemos juntos tu visión digital
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@letdemsmart.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Teléfono Internacional</h4>
+                            <p>+34 91 123 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Sitio Web</h4>
+                            <p>www.letdemsmart.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background">
+            <div class="footer-graphics">
+                <div class="graphic-element circle-1"></div>
+                <div class="graphic-element circle-2"></div>
+                <div class="graphic-element circle-3"></div>
+                <div class="graphic-element line-1"></div>
+                <div class="graphic-element line-2"></div>
+                <div class="graphic-element line-3"></div>
+                <div class="graphic-element rect-1"></div>
+                <div class="graphic-element rect-2"></div>
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-tagline" data-i18n="footer.tagline">Transformando el futuro digital</p>
+                    <div class="footer-copyright">
+                        <p data-i18n="footer.copy1">© 2025 LETDEMSMART.</p>
+                        <p data-i18n="footer.copy2">ALL RIGHTS RESERVED.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="i18n.js"></script>
+    <script src="portfolio-script.js"></script>
+
+</body>
+</html>

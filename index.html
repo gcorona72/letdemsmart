@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LetDem Smart® - Consultoría Estratégica</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Consultoría estratégica en IA, ciberseguridad, fintech y desarrollo de sistemas.">
+    <meta name="keywords" content="consultoría estratégica, IA, ciberseguridad, fintech, desarrollo de sistemas, transformación digital">
+    <meta name="author" content="LetDem Smart">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://letdemsmart.com/">
+    <meta property="og:title" content="LetDem Smart® - Consultoría Estratégica">
+    <meta property="og:description" content="Consultoría estratégica en IA, ciberseguridad, fintech y desarrollo de sistemas.">
+    <meta property="og:image" content="/android-icon-192x192.png">
+    <meta property="og:url" content="https://letdemsmart.com/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="LetDem Smart® - Consultoría Estratégica">
+    <meta name="twitter:description" content="Consultoría estratégica en IA, ciberseguridad, fintech y desarrollo de sistemas.">
+    <meta name="twitter:image" content="/android-icon-192x192.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link letdem-logo" data-i18n="nav.logo">LetDem Smart<sup>®</sup></a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" data-i18n="nav.inicio">Inicio</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link" data-i18n="nav.sectores">
+                        Sectores <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="data-e-ia.html" data-i18n="nav.dataIA">Data e IA</a>
+                        <a href="ciberseguridad.html" data-i18n="nav.ciberseguridad">Ciberseguridad</a>
+                        <a href="fintech.html" data-i18n="nav.fintech">Fintech</a>
+                        <a href="desarrollo-de-sistema.html" data-i18n="nav.desarrollo">Desarrollo de sistemas</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="./contacto.html" class="nav-link" data-i18n="nav.contacto">Contacto</a>
+                </li>
+                <li class="nav-item language-switcher">
+                    <span class="flag" onclick="setLanguage('es')" title="Español">🇪🇸</span>
+                    <span class="flag" onclick="setLanguage('en')" title="English">🇬🇧</span>
+                    <span class="flag" onclick="setLanguage('fr')" title="Français">🇫🇷</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero main-hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero.title">LetDem Smart<sup>®</sup></h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+                Consultoría estratégica en IA, ciberseguridad, fintech y desarrollo de sistemas.
+            </p>
+            <p class="hero-description" data-i18n="hero.description">
+                Expertos en transformación digital
+            </p>
+        </div>
+        
+        <!-- Animated Earth background -->
+        <div class="waves-container">
+            <canvas id="wavesCanvas"></canvas>
+        </div>
+
+        <!-- Client logos -->
+        <!--<div class="client-logos">
+            <div class="logos-grid">
+                <div class="logo-item">
+                    <i class="fas fa-headset"></i>
+                    <span>Consultoría Estratégica</span>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-globe-americas"></i>
+                    <span>Internacional</span>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-rocket"></i>
+                    <span>Ultimas Tecnologías</span>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-brain"></i>
+                    <span>Impulsado con IA</span>
+                </div>
+            </div>
+        </div>-->
+
+        <!-- Trust section -->
+        <div class="trust-section">
+            <p class="trust-title" data-i18n="trust.title">Con la confianza de empresas de todos los tamaños en todo el mundo.</p>
+            <p class="trust-description" data-i18n="trust.description">
+                Convertimos lo malo en bueno y lo bueno en Excelente
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="services-container">
+            <div class="services-intro">
+                <h2 class="services-title" data-i18n="services.title">
+                    Gestiona tu<br>
+                    transformación digital
+                </h2>
+                <p class="services-description" data-i18n="services.description">
+                    Gestiona fácilmente tus procesos digitales en un<br>
+                    solo lugar, ahorrando tiempo, recursos y esfuerzo.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.data-title">Data e IA</h3>
+                    <p class="service-description" data-i18n="services.data-desc">
+                        Toma decisiones inteligentes con datos<br>
+                        claros y automatización basada en IA.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.cyber-title">Ciberseguridad</h3>
+                    <p class="service-description" data-i18n="services.cyber-desc">
+                        Protege tu empresa con soluciones<br>
+                        robustas y prevención avanzada de<br>
+                        amenazas.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.fintech-title">Fintech</h3>
+                    <p class="service-description" data-i18n="services.fintech-desc">
+                        Optimiza tus operaciones financieras<br>
+                        con tecnología segura y eficiente.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="services.dev-title">Desarrollo de sistemas</h3>
+                    <p class="service-description" data-i18n="services.dev-desc">
+                        Construimos sistemas a medida que se<br>
+                        adaptan a tu negocio, no al revés.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cards Section -->
+    <section class="featured-cards">
+        <div class="cards-container">
+            <div class="featured-card">
+                <div class="card-content">
+                    <h3 class="card-title" data-i18n="cards.data-title">Data e IA</h3>
+                    <p class="card-description" data-i18n="cards.data-desc">
+                       Con un enfoque centrado en el usuario, el objetivo era crear una interfaz intuitiva para una gestión financiera sin esfuerzo, incorporando al mismo tiempo elementos de gamificación.
+                    </p>
+                    <a href="data-e-ia" class="card-button" data-i18n="cards.more">Saber más</a>
+                </div>
+                <div class="card-image">
+                    <img src="/public/images/data-e-ia-card-image.png" alt="Data e IA - Persona analizando datos con pantallas de código" />
+                </div>
+            </div>
+
+            <div class="featured-card">
+                <div class="card-content">
+                    <h3 class="card-title" data-i18n="cards.cyber-title">Ciberseguridad</h3>
+                    <p class="card-description" data-i18n="cards.cyber-desc">
+                        Implementamos estrategias integrales de ciberseguridad empresarial, desde arquitecturas de seguridad avanzadas hasta políticas de protección de datos que aseguran la continuidad del negocio.
+                    </p>
+                    <a href="ciberseguridad" class="card-button" data-i18n="cards.more">Saber más</a>
+                </div>
+                <div class="card-image">
+                    <img src="/public/images/ciber-card-image.png" alt="Ciberseguridad - Persona con gafas analizando código de seguridad" />
+                </div>
+            </div>
+
+            <div class="featured-card">
+                <div class="card-content">
+                    <h3 class="card-title" data-i18n="cards.dev-title">Desarrollo de sistema</h3>
+                    <p class="card-description" data-i18n="cards.dev-desc">
+                        El objetivo era crear una plataforma robusta y escalable que permitiera a las empresas gestionar sus datos de manera eficiente, con un enfoque en la seguridad y la facilidad de uso.
+                    </p>
+                    <a href="desarrollo-de-sistema" class="card-button" data-i18n="cards.more">Saber más</a>
+                </div>
+                <div class="card-image">
+                    <img src="/public/images/desarrollo-sistemas-card-image.png" alt="Desarrollo de sistemas - Centro de datos con servidores iluminados en azul" />
+                </div>
+            </div>
+
+            <div class="featured-card">
+                <div class="card-content">
+                    <h3 class="card-title" data-i18n="cards.fintech-title">FinTech</h3>
+                    <p class="card-description" data-i18n="cards.fintech-desc">
+                        Desarrollamos plataformas de pagos y creamos soluciones financieras personalizadas que permiten a las empresas gestionar transacciones de manera rápida y segura, con un enfoque en la experiencia del usuario y la integración de tecnologías avanzadas.
+                    </p>
+                    <a href="fintech" class="card-button" data-i18n="cards.more">Saber más</a>
+                </div>
+                <div class="card-image">
+                    <img src="/public/images/fintech-card-image.png" alt="FinTech - Tablet con gráficos financieros coloridos" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy">
+        <div class="philosophy-container">
+            <div class="philosophy-header">
+                <h2 class="philosophy-title" data-i18n="philosophy.title">Nuestra Filosofía</h2>
+                <h3 class="philosophy-subtitle" data-i18n="philosophy.subtitle">
+                    Transformamos el potencial<br>
+                    digital en impacto real
+                </h3>
+                <p class="philosophy-intro" data-i18n="philosophy.intro">
+                    En <strong>LetDem Smart</strong>, creemos que la tecnología no es un fin, sino un medio para lograr grandes transformaciones.<br>
+                    Nos mueve una visión clara: que cada organización, sin importar su tamaño o sector, pueda aprovechar el poder de los datos, la inteligencia artificial y la innovación para crecer, protegerse y liderar el cambio.
+                </p>
+            </div>
+
+            <div class="philosophy-content">
+                <div class="philosophy-image">
+                    <img src="/public/images/philosophy-image.png" alt="Esfera digital con efectos azules representando transformación digital" />
+                </div>
+                
+                <div class="philosophy-features">
+                    <h4 class="features-title" data-i18n="philosophy.features-title">¿QUÉ NOS DIFERENCIA?</h4>
+
+                    <div class="feature-intro" data-i18n="philosophy.feature-intro">
+                        <p><strong>Visión estratégica + ejecución técnica.</strong> No solo te decimos qué hacer: lo hacemos contigo.</p>
+                    </div>
+
+                    <ul class="features-list">
+                        <li class="feature-item" data-i18n="philosophy.feature1">
+                            <strong>Compromiso total.</strong> Cada cliente es un socio. Tu éxito es nuestra prioridad.
+                        </li>
+                        <li class="feature-item" data-i18n="philosophy.feature2">
+                            <strong>Expertise real.</strong> Hemos ayudado a decenas de organizaciones a adoptar IA, proteger su información y digitalizar sus operaciones.
+                        </li>
+                        <li class="feature-item" data-i18n="philosophy.feature3">
+                            <strong>Ética y confianza.</strong> No vendemos humo. Entregamos soluciones que funcionan y que puedes medir.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Presence Section -->
+    <section class="global-presence">
+        <div class="global-presence-container">
+            <div class="global-presence-header">
+                <p class="global-presence-label" data-i18n="global.label">// PRESENCIA INTERNACIONAL</p>
+                <h2 class="global-presence-title" data-i18n="global.title">
+                    Reconocimiento mundial<br>
+                    y presencia global
+                </h2>
+            </div>
+
+            <div class="global-presence-content">
+                <div class="expertise-highlights">
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <h3 class="expertise-title" data-i18n="global.expertise1-title">Ponentes Internacionales</h3>
+                        <p class="expertise-description" data-i18n="global.expertise1-desc">
+                            Nuestros expertos son ponentes en los mayores eventos internacionales sobre ciberseguridad, compartiendo conocimiento de vanguardia con la comunidad global.
+                        </p>
+                    </div>
+
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3 class="expertise-title" data-i18n="global.expertise2-title">Presencia Global</h3>
+                        <p class="expertise-description" data-i18n="global.expertise2-desc">
+                            Con presencia estratégica en EEUU, España, Singapur y filiales en una decena de países, ofrecemos soluciones personalizadas con estándares internacionales.
+                        </p>
+                    </div>
+
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="expertise-title" data-i18n="global.expertise3-title">Innovación Sectorial</h3>
+                        <p class="expertise-description" data-i18n="global.expertise3-desc">
+                            Nuestro mayor logro es crear procesos innovadores en sectores clave, transformando industrias a través de soluciones tecnológicas disruptivas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="global-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label" data-i18n="global.stat1">Países con filiales</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label" data-i18n="global.stat2">Continentes</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label" data-i18n="global.stat3">Eventos internacionales</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label" data-i18n="global.stat4">Procesos innovadores</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="testimonials-container">
+            <div class="testimonials-header">
+                <p class="testimonials-label" data-i18n="testimonials.label">// TESTIMONIOS</p>
+                <h2 class="testimonials-title" data-i18n="testimonials.title">
+                    Lo que dicen nuestros clientes<br>
+                    sobre colaborar con nosotros
+                </h2>
+            </div>
+
+            <div class="testimonials-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Testimonial 1 - Daniel Carter -->
+                        <div class="testimonial-slide active">
+                            <!--<div class="testimonial-avatar">
+                                <img src="/placeholder.svg?height=60&width=60" alt="Daniel Carter" />
+                            </div>-->
+                            <p class="testimonial-text" data-i18n="testimonials.t1-text">
+                                LetDem Smart nos acompañó desde la estrategia hasta el desarrollo de nuestra plataforma fintech. Su conocimiento del sector regulado y su enfoque ágil marcaron una gran diferencia en el resultado final.
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>Daniel Carter</h4>
+                                <p data-i18n="testimonials.t1-role">CEO, empresa fintech de pagos internacionales</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 - Dan Farrelly -->
+                        <div class="testimonial-slide">
+                            <!--<div class="testimonial-avatar">
+                                <img src="/placeholder.svg?height=60&width=60" alt="Dan Farrelly" />
+                            </div>-->
+                            <p class="testimonial-text" data-i18n="testimonials.t2-text">
+                                Gracias al equipo de LetDem Smart, logramos implementar un sistema de análisis predictivo que redujo nuestros tiempos de respuesta en más del 40%. Hoy tomamos decisiones con datos en tiempo real y con plena confianza.
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>Dan Farrelly</h4>
+                                <p data-i18n="testimonials.t2-role">Director de Operaciones, empresa de logística internacional</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 - Brandon Lee -->
+                        <div class="testimonial-slide">
+                            <!--<div class="testimonial-avatar">
+                                <img src="/placeholder.svg?height=60&width=60" alt="Brandon Lee" />
+                            </div>-->
+                            <p class="testimonial-text" data-i18n="testimonials.t3-text">
+                                Pudimos desplegar MFA, SSO y políticas avanzadas de ciberseguridad en semanas, no meses. LetDem Smart no solo aceleró el proceso, sino que también elevó la seguridad de nuestra infraestructura a estándares empresariales.
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>Brandon Lee</h4>
+                                <p data-i18n="testimonials.t3-role">CTO, startup tecnológica en crecimiento</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 4 - Michael Turner -->
+                        <div class="testimonial-slide">
+                            <!--<div class="testimonial-avatar">
+                                <img src="/placeholder.svg?height=60&width=60" alt="Michael Turner" />
+                            </div>-->
+                            <p class="testimonial-text" data-i18n="testimonials.t4-text">
+                                Con la ayuda de LetDem Smart, transformamos por completo nuestra arquitectura de datos. Ahora tenemos un sistema escalable en la nube y reportes automatizados que antes tardaban días. Un cambio total.
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>Michael Turner</h4>
+                                <p data-i18n="testimonials.t4-role">Responsable de BI, empresa del sector retail</p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 5 - Sara Williams -->
+                        <div class="testimonial-slide">
+                            <!--<div class="testimonial-avatar">
+                                <img src="/placeholder.svg?height=60&width=60" alt="Sara Williams" />
+                            </div>-->
+                            <p class="testimonial-text" data-i18n="testimonials.t5-text">
+                                La integración de inteligencia artificial generativa con LetDem Smart nos permitió automatizar tareas complejas en atención al cliente. Nuestra eficiencia se disparó y la experiencia del usuario mejoró notablemente.
+                            </p>
+                            <div class="testimonial-author">
+                                <h4>Sara Williams</h4>
+                                <p data-i18n="testimonials.t5-role">CEO at Orion Ventures</p>
+                            </div>
+                        </div>
+                    </div>
+
+                        <div class="carousel-counter">
+                            <span id="currentSlide">1</span> <span data-i18n="carousel.of">de</span> <span id="totalSlides">5</span> //
+                        </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-next" id="nextBtn" data-i18n="carousel.next">
+                        Siguiente <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="carousel-btn carousel-prev" id="prevBtn" data-i18n="carousel.prev">
+                        <i class="fas fa-arrow-left"></i> Anterior
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background">
+            <div class="footer-graphics">
+                <div class="graphic-element circle-1"></div>
+                <div class="graphic-element circle-2"></div>
+                <div class="graphic-element circle-3"></div>
+                <div class="graphic-element line-1"></div>
+                <div class="graphic-element line-2"></div>
+                <div class="graphic-element line-3"></div>
+                <div class="graphic-element rect-1"></div>
+                <div class="graphic-element rect-2"></div>
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <!-- Social Media Links -->
+            <!-- <div class="footer-social">
+                <a href="#" class="social-link">
+                    <span>Facebook</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <span>LinkedIn</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <span>Youtube</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <span>Instagram</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div> -->
+
+            <!-- Footer Content -->
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-tagline" data-i18n="footer.tagline">Automatiza tu contabilidad con inteligencia</p>
+                    <div class="footer-copyright">
+                        <p data-i18n="footer.copy1">© 2025 LETDEMSMART.</p>
+                        <p data-i18n="footer.copy2">ALL RIGHTS RESERVED.</p>
+                    </div>
+                </div>
+
+                <div class="footer-right">
+                    <h4 class="footer-section-title" data-i18n="footer.product">PRODUCT</h4>
+                    <nav class="footer-nav">
+                        <a href="#" class="footer-nav-link" data-i18n="footer.link.home">Inicio</a>
+                        <a href="#" class="footer-nav-link" data-i18n="footer.link.services">Servicios</a>
+                        <a href="#" class="footer-nav-link" data-i18n="footer.link.testimonials">Testimonios</a>
+                        <a href="#" class="footer-nav-link" data-i18n="footer.link.contact">Contacto</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

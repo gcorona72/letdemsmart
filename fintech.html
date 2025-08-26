@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech - LetDem Smart® - Consultoría Estratégica</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Soluciones fintech para transformar tus procesos financieros con tecnología y estrategia.">
+    <meta name="keywords" content="fintech, finanzas, tecnología financiera, transformación digital, consultoría">
+    <meta name="author" content="LetDem Smart">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://letdemsmart.com/fintech">
+    <meta property="og:title" content="Fintech - LetDem Smart®">
+    <meta property="og:description" content="Soluciones fintech para transformar tus procesos financieros con tecnología y estrategia.">
+    <meta property="og:image" content="/android-icon-192x192.png">
+    <meta property="og:url" content="https://letdemsmart.com/fintech">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Fintech - LetDem Smart®">
+    <meta name="twitter:description" content="Soluciones fintech para transformar tus procesos financieros con tecnología y estrategia.">
+    <meta name="twitter:image" content="/android-icon-192x192.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link letdem-logo" data-i18n="nav.logo">LetDem Smart<sup>®</sup></a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link" data-i18n="nav.inicio">Inicio</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link" data-i18n="nav.sectores">
+                        Sectores <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-content">
+                        <a href="data-e-ia.html" data-i18n="nav.dataIA">Data e IA</a>
+                        <a href="ciberseguridad.html" data-i18n="nav.ciberseguridad">Ciberseguridad</a>
+                        <a href="fintech.html" data-i18n="nav.fintech">Fintech</a>
+                        <a href="desarrollo-de-sistema.html" data-i18n="nav.desarrollo">Desarrollo de sistemas</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="contacto.html" class="nav-link" data-i18n="nav.contacto">Contacto</a>
+                </li>
+                <li class="nav-item language-switcher">
+                    <span class="flag" onclick="setLanguage('es')" title="Español">🇪🇸</span>
+                    <span class="flag" onclick="setLanguage('en')" title="English">🇬🇧</span>
+                    <span class="flag" onclick="setLanguage('fr')" title="Français">🇫🇷</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="fintech-main">
+        <!-- Section 1: Fintech Hero -->
+        <section class="fintech-hero">
+            <div class="fintech-hero-container">
+                <div class="hero-content">
+                    <div class="hero-left">
+                        <h1 class="fintech-title" data-i18n="fintech.hero-title">FINTECH</h1>
+                        <div class="hero-info">
+                            <h2 class="hero-subtitle" data-i18n="fintech.hero-subtitle">Proyección de beneficios</h2>
+                            <p class="hero-description" data-i18n="fintech.hero-description">
+                                Impulsamos la transformación financiera mediante soluciones tecnológicas, estratégicas y regulatorias diseñadas para maximizar competitividad y eficiencia.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-right">
+                        <div class="hero-image">
+                            <img src="public/images/tablet-graficos.jpg" alt="Tablet con gráficos financieros" />
+                        </div>
+                    </div>
+                </div>
+
+                <!--<div class="chart-section">
+                    <div class="chart-container">
+                        <svg viewBox="0 0 600 200" class="growth-chart">
+                            <g class="chart-bars">
+                                <rect x="50" y="160" width="20" height="20" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="80" y="140" width="20" height="40" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="110" y="150" width="20" height="30" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="140" y="120" width="20" height="60" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="170" y="130" width="20" height="50" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="200" y="100" width="20" height="80" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="230" y="110" width="20" height="70" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="260" y="90" width="20" height="90" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="290" y="80" width="20" height="100" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="320" y="70" width="20" height="110" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="350" y="60" width="20" height="120" fill="#4a9eff" opacity="0.8"/>
+                                <rect x="380" y="40" width="20" height="140" fill="#4a9eff" opacity="0.8"/>
+                            </g>
+                            
+                            <g class="trend-line">
+                                <polyline points="60,170 90,150 120,160 150,130 180,140 210,110 240,120 270,100 300,90 330,80 360,70 390,50" 
+                                         fill="none" stroke="#00ff88" stroke-width="3" opacity="0.9"/>
+                                
+                                <circle cx="60" cy="170" r="4" fill="#00ff88"/>
+                                <circle cx="90" cy="150" r="4" fill="#00ff88"/>
+                                <circle cx="120" cy="160" r="4" fill="#00ff88"/>
+                                <circle cx="150" cy="130" r="4" fill="#00ff88"/>
+                                <circle cx="180" cy="140" r="4" fill="#00ff88"/>
+                                <circle cx="210" cy="110" r="4" fill="#00ff88"/>
+                                <circle cx="240" cy="120" r="4" fill="#00ff88"/>
+                                <circle cx="270" cy="100" r="4" fill="#00ff88"/>
+                                <circle cx="300" cy="90" r="4" fill="#00ff88"/>
+                                <circle cx="330" cy="80" r="4" fill="#00ff88"/>
+                                <circle cx="360" cy="70" r="4" fill="#00ff88"/>
+                                <circle cx="390" cy="50" r="4" fill="#00ff88"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            -->
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title" data-i18n="fintech.service1-title">Estrategia de Entrada al Mercado Fintech</h3>
+                            <p class="service-description" data-i18n="fintech.service1-desc">
+                                Definimos planes para lanzar productos financieros digitales, validar modelos de negocio y obtener licencias.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title" data-i18n="fintech.service2-title">Optimización de Medios de Pago y Gestión del Fraude</h3>
+                            <p class="service-description" data-i18n="fintech.service2-desc">
+                                Analizamos y mejoramos tus sistemas de pago, cobros y detección de fraude. Beneficios: eleva la tasa de aceptación de pagos, reduce pérdidas y mejora la confianza de clientes y socios.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title" data-i18n="fintech.service3-title">Arquitectura y Tecnología Fintech</h3>
+                            <p class="service-description" data-i18n="fintech.service3-desc">
+                                Diseñamos plataformas cloud escalables, microservicios y APIs para interoperabilidad bancaria. Beneficios: aseguras flexibilidad, conectividad con bancos y alto rendimiento en entornos digitales.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3 class="service-title" data-i18n="fintech.service4-title">Cumplimiento Normativo y Due Diligence</h3>
+                            <p class="service-description" data-i18n="fintech.service4-desc">
+                                Asesoramos en regulaciones como PSD2, Open Banking, KYC y prevención de blanqueo. Beneficios: garantizas legalidad operativa, proteges tu reputación y estás listo para auditorías.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Benefits -->
+        <section class="fintech-benefits">
+            <div class="benefits-container">
+                <h2 class="benefits-main-title" data-i18n="fintech.benefits-title">
+                    Beneficios e<br>
+                    implementación Fintech
+                </h2>
+
+                <div class="benefits-grid">
+                    <!-- Strategic Benefits -->
+                    <div class="benefits-column">
+                        <h3 class="column-title" data-i18n="fintech.benefits-col1-title">Beneficios<br>Estratégicos</h3>
+                        <p class="column-subtitle" data-i18n="fintech.benefits-col1-sub">Para startups fintech y desarrolladores</p>
+
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <span class="benefit-text" data-i18n="fintech.benefit1">Mayor seguridad</span>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-expand-arrows-alt"></i>
+                                </div>
+                                <span class="benefit-text" data-i18n="fintech.benefit2">Escalabilidad</span>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <span class="benefit-text" data-i18n="fintech.benefit3">Eficiencia en medios de pago</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Operational Benefits -->
+                    <div class="benefits-column">
+                        <h3 class="column-title" data-i18n="fintech.benefits-col2-title">Beneficios<br>Operativos</h3>
+                        <p class="column-subtitle" data-i18n="fintech.benefits-col2-sub">Para empresas en crecimiento</p>
+
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <span class="benefit-text" data-i18n="fintech.benefit4">Aceleración del time-to-market</span>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <span class="benefit-text" data-i18n="fintech.benefit5">Toma de decisiones basada en datos</span>
+                            </div>
+
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-users-cog"></i>
+                                </div>
+                                <span class="benefit-text" data-i18n="fintech.benefit6">Capacitación y autonomía</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Testimonials -->
+        <section class="fintech-testimonials">
+            <div class="testimonials-container">
+                <div class="testimonials-header">
+                    <p class="testimonials-label" data-i18n="testimonials.label">// TESTIMONIOS</p>
+                    <h2 class="testimonials-title" data-i18n="testimonials.title">
+                        Lo que dicen nuestros clientes<br>
+                        sobre colaborar con nosotros
+                    </h2>
+                </div>
+
+                <div class="testimonials-carousel">
+                    <div class="carousel-container">
+                        <div class="carousel-track" id="fintechCarouselTrack">
+                            <!-- Testimonial 1 - Dan Farrelly -->
+                            <div class="testimonial-slide active">
+                                <!--<div class="testimonial-avatar">
+                                    <img src="/placeholder.svg?height=60&width=60" alt="Dan Farrelly" />
+                                </div>-->
+                                <p class="testimonial-text" data-i18n="testimonials.t2-text">
+                                    Gracias al equipo de LetDem Smart, logramos implementar un sistema de análisis predictivo que redujo nuestros tiempos de respuesta en más del 40%. Hoy tomamos decisiones con datos en tiempo real y con plena confianza.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4>Dan Farrelly</h4>
+                                    <p data-i18n="testimonials.t2-role">Director de Operaciones, empresa de logística internacional</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 2 - Brandon Lee -->
+                            <div class="testimonial-slide">
+                                <!--<div class="testimonial-avatar">
+                                    <img src="/placeholder.svg?height=60&width=60" alt="Brandon Lee" />
+                                </div>-->
+                                <p class="testimonial-text" data-i18n="testimonials.t3-text">
+                                    Pudimos desplegar MFA, SSO y políticas avanzadas de ciberseguridad en semanas, no meses. LetDem Smart no solo aceleró el proceso, sino que también elevó la seguridad de nuestra infraestructura a estándares empresariales.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4>Brandon Lee</h4>
+                                    <p data-i18n="testimonials.t3-role">CTO, startup tecnológica en crecimiento</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 3 - Michael Turner -->
+                            <div class="testimonial-slide">
+                                <!--<div class="testimonial-avatar">
+                                    <img src="/placeholder.svg?height=60&width=60" alt="Michael Turner" />
+                                </div>-->
+                                <p class="testimonial-text" data-i18n="testimonials.t4-text">
+                                    Con la ayuda de LetDem Smart, transformamos por completo nuestra arquitectura de datos. Ahora tenemos un sistema escalable en la nube y reportes automatizados que antes tardaban días. Un cambio total.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4>Michael Turner</h4>
+                                    <p data-i18n="testimonials.t4-role">Responsable de BI, empresa del sector retail</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 4 - Sara Williams -->
+                            <div class="testimonial-slide">
+                                <!--<div class="testimonial-avatar">
+                                    <img src="/placeholder.svg?height=60&width=60" alt="Sara Williams" />
+                                </div>-->
+                                <p class="testimonial-text" data-i18n="testimonials.t5-text">
+                                    La integración de inteligencia artificial generativa con LetDem Smart nos permitió automatizar tareas complejas en atención al cliente. Nuestra eficiencia se disparó y la experiencia del usuario mejoró notablemente.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4>Sara Williams</h4>
+                                    <p data-i18n="testimonials.t5-role">CEO at Orion Ventures</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 5 - Daniel Carter -->
+                            <div class="testimonial-slide">
+                                <!--<div class="testimonial-avatar">
+                                    <img src="/placeholder.svg?height=60&width=60" alt="Daniel Carter" />
+                                </div>-->
+                                <p class="testimonial-text" data-i18n="testimonials.t1-text">
+                                    LetDem Smart nos acompañó desde la estrategia hasta el desarrollo de nuestra plataforma fintech. Su conocimiento del sector regulado y su enfoque ágil marcaron una gran diferencia en el resultado final.
+                                </p>
+                                <div class="testimonial-author">
+                                    <h4>Daniel Carter</h4>
+                                    <p data-i18n="testimonials.t1-role">CEO, empresa fintech de pagos internacionales</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-counter">
+                            <span id="fintechCurrentSlide">1</span> <span data-i18n="carousel.of">de</span> <span id="fintechTotalSlides">5</span> //
+                        </div>
+                    </div>
+
+                    <div class="carousel-controls">
+                        <button class="carousel-btn carousel-next" id="fintechNextBtn" data-i18n="carousel.next">
+                            Siguiente <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="carousel-btn carousel-prev" id="fintechPrevBtn" data-i18n="carousel.prev">
+                            <i class="fas fa-arrow-left"></i> Anterior
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-background">
+            <div class="footer-graphics">
+                <div class="graphic-element circle-1"></div>
+                <div class="graphic-element circle-2"></div>
+                <div class="graphic-element circle-3"></div>
+                <div class="graphic-element line-1"></div>
+                <div class="graphic-element line-2"></div>
+                <div class="graphic-element line-3"></div>
+                <div class="graphic-element rect-1"></div>
+                <div class="graphic-element rect-2"></div>
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <!-- Social Media Links -->
+            <!-- <div class="footer-social">
+                <a href="#" class="social-link">
+                    <span>Facebook</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <span>LinkedIn</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <span>Youtube</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <span>Instagram</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div> -->
+
+            <!-- Footer Content -->
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-tagline" data-i18n="footer.tagline">Automatiza tu contabilidad con inteligencia</p>
+                    <div class="footer-copyright">
+                        <p data-i18n="footer.copy1">© 2025 LETDEMSMART.</p>
+                        <p data-i18n="footer.copy2">ALL RIGHTS RESERVED.</p>
+                    </div>
+                </div>
+
+                <div class="footer-right">
+                    <h4 class="footer-section-title" data-i18n="footer.product">PRODUCT</h4>
+                    <nav class="footer-nav">
+                        <a href="index.html" class="footer-nav-link" data-i18n="footer.link.home">Inicio</a>
+                        <a href="data-e-ia.html" class="footer-nav-link" data-i18n="nav.dataIA">Data e IA</a>
+                        <a href="fintech.html" class="footer-nav-link" data-i18n="nav.fintech">Fintech</a>
+                        <a href="contacto.html" class="footer-nav-link" data-i18n="footer.link.contact">Contacto</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="fintech-script.js"></script>
+</body>
+</html>

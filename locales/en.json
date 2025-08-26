@@ -1,0 +1,210 @@
+{
+  "nav": {
+    "logo": "LetDem Smart<sup>®</sup>",
+    "inicio": "Home",
+    "sectores": "Sectors",
+    "dataIA": "Data & AI",
+    "ciberseguridad": "Cybersecurity",
+    "fintech": "Fintech",
+    "desarrollo": "System Development",
+    "contacto": "Contact"
+  },
+  "hero": {
+    "title": "LetDem Smart<sup>®</sup>",
+    "subtitle": "Strategic consulting in AI, cybersecurity, fintech and system development.",
+    "description": "Experts in digital transformation"
+  },
+  "trust": {
+    "title": "Trusted by companies of all sizes worldwide.",
+    "description": "We turn the bad into good and the good into Excellent"
+  },
+  "services": {
+    "title": "Manage your<br>digital transformation",
+    "description": "Easily manage your digital processes in one<br>place, saving time, resources and effort.",
+    "data-title": "Data & AI",
+    "data-desc": "Make smart decisions with clear data<br>and AI-based automation.",
+    "cyber-title": "Cybersecurity",
+    "cyber-desc": "Protect your company with<br>advanced, tailored security solutions.",
+    "fintech-title": "Fintech",
+    "fintech-desc": "Boost your financial services with<br>modern, secure technology.",
+    "dev-title": "System Development",
+    "dev-desc": "Build custom systems that scale with<br>your business."
+  },
+  "cards": {
+    "data-title": "Data & AI",
+    "data-desc": "With a user-centered approach, the goal was to create an intuitive interface for effortless financial management while incorporating gamification elements.",
+    "cyber-title": "Cybersecurity",
+    "cyber-desc": "We implement comprehensive enterprise cybersecurity strategies, from advanced security architectures to data protection policies that ensure business continuity.",
+    "dev-title": "System Development",
+    "dev-desc": "The objective was to create a robust and scalable platform that allows companies to manage their data efficiently, focusing on security and ease of use.",
+    "fintech-title": "FinTech",
+    "fintech-desc": "We develop payment platforms and create tailored financial solutions that let companies manage transactions quickly and securely, emphasizing user experience and advanced technology integration.",
+    "more": "Learn more"
+  },
+  "philosophy": {
+    "title": "Our Philosophy",
+    "subtitle": "We turn digital potential<br>into real impact",
+    "intro": "At <strong>LetDem Smart</strong>, we believe technology is not an end but a means to achieve great transformations.<br>We are driven by a clear vision: that every organization, regardless of size or sector, can leverage data, artificial intelligence and innovation to grow, protect itself and lead change.",
+    "features-title": "WHAT SETS US APART?",
+    "feature-intro": "<p><strong>Strategic vision + technical execution.</strong> We don't just tell you what to do—we do it with you.</p>",
+    "feature1": "<strong>Total commitment.</strong> Every client is a partner. Your success is our priority.",
+    "feature2": "<strong>Real expertise.</strong> We've helped dozens of organizations adopt AI, protect their information and digitize their operations.",
+    "feature3": "<strong>Ethics and trust.</strong> We don't sell smoke. We deliver solutions that work and can be measured."
+  },
+  "global": {
+    "label": "// INTERNATIONAL PRESENCE",
+    "title": "Worldwide recognition<br>and global presence",
+    "expertise1-title": "International Speakers",
+    "expertise1-desc": "Our experts speak at the largest international cybersecurity events, sharing cutting-edge knowledge with the global community.",
+    "expertise2-title": "Global Presence",
+    "expertise2-desc": "With strategic presence in the USA, Spain, Singapore and branches in a dozen countries, we offer personalized solutions with international standards.",
+    "expertise3-title": "Sector Innovation",
+    "expertise3-desc": "Our greatest achievement is creating innovative processes in key sectors, transforming industries through disruptive technological solutions.",
+    "stat1": "Countries with branches",
+    "stat2": "Continents",
+    "stat3": "International events",
+    "stat4": "Innovative processes"
+  },
+  "testimonials": {
+    "label": "// TESTIMONIALS",
+    "title": "What our clients say<br>about working with us",
+    "t1-text": "LetDem Smart accompanied us from strategy to the development of our fintech platform. Their knowledge of the regulated sector and agile approach made a big difference in the final result.",
+    "t1-role": "CEO, international payments fintech",
+    "t2-text": "Thanks to the LetDem Smart team, we implemented a predictive analysis system that reduced our response times by over 40%. Today we make decisions with real-time data and full confidence.",
+    "t2-role": "COO, international logistics company",
+    "t3-text": "We deployed MFA, SSO and advanced cybersecurity policies in weeks, not months. LetDem Smart not only accelerated the process but also elevated our infrastructure security to enterprise standards.",
+    "t3-role": "CTO, growing tech startup",
+    "t4-text": "With LetDem Smart's help, we completely transformed our data architecture. We now have a scalable cloud system and automated reports that used to take days. A total change.",
+    "t4-role": "BI Manager, retail sector company",
+    "t5-text": "Integrating generative artificial intelligence with LetDem Smart allowed us to automate complex customer service tasks. Our efficiency skyrocketed and user experience improved notably.",
+    "t5-role": "CEO at Orion Ventures"
+  },
+  "carousel": {
+    "of": "of",
+    "next": "Next <i class=\"fas fa-arrow-right\"></i>",
+    "prev": "<i class=\"fas fa-arrow-left\"></i> Previous"
+  },
+  "footer": {
+    "tagline": "Automate your accounting intelligently",
+    "copy1": "© 2025 LETDEMSMART.",
+    "copy2": "ALL RIGHTS RESERVED.",
+    "product": "PRODUCT",
+    "link": {
+      "home": "Home",
+      "services": "Services",
+      "testimonials": "Testimonials",
+      "contact": "Contact"
+    }
+  },
+
+  "cyber": {
+    "hero-title": "Cybersecurity",
+    "hero-subtitle": "Strategic consulting in AI, cybersecurity, fintech and<br>system development.",
+    "hero-description": "We drive your digital transformation with<br>smart, secure and tailored solutions.",
+    "trust-text": "Trusted by companies of all sizes worldwide.",
+    "trust-description": "From small startups to large<br>multinationals.",
+    "block1-title": "Proactive Threat Protection",
+    "block1-desc": "We implement continuous monitoring and early detection systems to anticipate and neutralize attacks before they impact operations.",
+    "block2-title": "Response and Recovery Plans",
+    "block2-desc": "We develop and test incident response protocols and data recovery to ensure business continuity in any eventuality."
+  },
+  "risk": {
+    "title": "Risk Assessment and Management",
+    "desc": "We identify vulnerabilities, assess threat impact and define mitigation plans tailored to your business.",
+    "benefit1": "Reduce risks before they become incidents.",
+    "benefit2": "Discover weaknesses before attackers do.",
+    "button": "More Information"
+  },
+  "monitor": {
+    "title": "Monitoring and Incident Response",
+    "desc": "We implement detection and response solutions (EDR, SIEM) to maintain continuous vigilance and act on threats in real time.",
+    "benefit1": "Minimize response time and reduce impact.",
+    "benefit2": "Reinforce internal security and protect critical data.",
+    "button": "More Information"
+  },
+  "data": {
+    "hero-title": "DATA AND ARTIFICIAL\nINTELLIGENCE CONSULTING",
+    "hero-subtitle": "Drive your business with data-driven decisions\nand AI solutions",
+    "automation-title": "PROCESS AUTOMATION",
+    "automation-desc": "We implement AI solutions that automate repetitive tasks, improving operational efficiency and reducing human error.",
+    "solutions-title": "CUSTOM AI SOLUTIONS",
+    "solutions-desc": "We develop and integrate AI tools tailored to your business needs, from recommendation systems to virtual assistants.",
+    "benefits-title": "Why implement Artificial Intelligence in your company?",
+    "benefits-desc": "Adopting AI strategically is much more than a tech trend. These are some concrete benefits:",
+    "benefit1-title": "Greater operational efficiency",
+    "benefit1-desc": "Automate tasks, reduce errors and optimize resource use.",
+    "benefit2-title": "Smarter decisions",
+    "benefit2-desc": "Turn data into useful information for better decisions.",
+    "benefit3-title": "Personalized experience",
+    "benefit3-desc": "Adapt your services to each client with intelligent systems.",
+    "benefit4-title": "Competitive advantage",
+    "benefit4-desc": "Respond faster to the market and improve key processes."
+  },
+  "fintech": {
+    "hero-title": "FINTECH",
+    "hero-subtitle": "Benefit projection",
+    "hero-description": "We drive financial transformation through technological, strategic and regulatory solutions designed to maximize competitiveness and efficiency.",
+    "service1-title": "Fintech Go-to-Market Strategy",
+    "service1-desc": "We define plans to launch digital financial products, validate business models and obtain licenses.",
+    "service2-title": "Payment Optimization and Fraud Management",
+    "service2-desc": "We analyze and improve your payment systems, collections and fraud detection. Benefits: raise payment acceptance rates, reduce losses and build trust with clients and partners.",
+    "service3-title": "Fintech Architecture and Technology",
+    "service3-desc": "We design scalable cloud platforms, microservices and APIs for banking interoperability. Benefits: ensure flexibility, connectivity with banks and high performance in digital environments.",
+    "service4-title": "Regulatory Compliance and Due Diligence",
+    "service4-desc": "We advise on regulations like PSD2, Open Banking, KYC and anti-money laundering. Benefits: guarantee operational legality, protect your reputation and prepare for audits.",
+    "benefits-title": "Fintech Benefits and Implementation",
+    "benefits-col1-title": "Strategic<br>Benefits",
+    "benefits-col1-sub": "For fintech startups and developers",
+    "benefit1": "Greater security",
+    "benefit2": "Scalability",
+    "benefit3": "Payment efficiency",
+    "benefits-col2-title": "Operational<br>Benefits",
+    "benefits-col2-sub": "For growing companies",
+    "benefit4": "Faster time-to-market",
+    "benefit5": "Data-driven decision making",
+    "benefit6": "Training and autonomy"
+  },
+  "development": {
+    "hero-title": "Development and Implementation of<br>Enterprise Systems",
+    "hero-subtitle": "System development focused on ERP, cloud architectures, IT infrastructure and enterprise solutions",
+    "benefit1": "Standardization and automation of key processes.",
+    "benefit2": "Technology scalability aligned with business growth.",
+    "benefit3": "Greater control over system architecture and security.",
+    "bottom1-title": "Thorough requirements analysis and documentation",
+    "bottom1-desc": "Before development begins, it's essential to understand and document business and user needs in detail. This avoids misunderstandings, reduces rework and ensures the system meets real expectations.",
+    "bottom2-title": "Modular and scalable design",
+    "bottom2-desc": "Architecting the system in independent modules makes maintenance easier, improves component reuse and enables technology scalability aligned with business growth or future changes.",
+    "services-title": "Key services",
+    "services-desc": "We offer comprehensive solutions ranging from ERP development to IT infrastructure and security, designed to optimize and protect your business.",
+    "service1-title": "ERP Development and Integration",
+    "service1-desc": "We create and implement enterprise resource planning (ERP) systems tailored to your specific processes: finance, human resources, logistics, sales and more.",
+    "service1-button": "Contact us",
+    "service2-title": "Business Management Systems (CRM, SCM, BI)",
+    "service2-desc": "We design integrated solutions for managing customer relationships, supply chains and business analytics.",
+    "service3-title": "Cloud Architecture and DevOps",
+    "service3-desc": "We design scalable cloud architectures with DevOps strategies for automation, continuous integration and optimization of enterprise resources.",
+    "service4-title": "Critical infrastructure development",
+    "service4-desc": "We implement secure and scalable networks designed to handle critical loads and ensure business continuity."
+  },
+  "contact": {
+    "title": "Connect with Us",
+    "description": "We transform organizations through innovative technological strategies. If you're looking to take your company to the next level with AI, cybersecurity, fintech or system development solutions, our team of experts is ready to collaborate with you. Connect with us and start your digital transformation!",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "maps": "Google Maps"
+  },
+  "form": {
+    "title": "Sign Up",
+    "name": "Name",
+    "lastname": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "submit": "Send"
+  },
+  "portfolio": {
+    "subtitle": "Who are we?",
+    "description1": "Consultancy specialized in IT solutions\nwith a focus on cybersecurity",
+    "description2": "With more than 10 years of experience implementing secure technological solutions,\nwe are specialists in digital transformation with cybersecurity as a fundamental pillar.\nOur expertise combines technical innovation with strategic business vision."
+  }
+}

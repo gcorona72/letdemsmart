@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "logo": "LetDem Smart<sup>®</sup>",
+    "inicio": "Accueil",
+    "sectores": "Secteurs",
+    "dataIA": "Données et IA",
+    "ciberseguridad": "Cybersécurité",
+    "fintech": "Fintech",
+    "desarrollo": "Développement de systèmes",
+    "contacto": "Contact"
+  },
+  "hero": {
+    "title": "LetDem Smart<sup>®</sup>",
+    "subtitle": "Conseil stratégique en IA, cybersécurité, fintech et développement de systèmes.",
+    "description": "Experts en transformation numérique"
+  },
+  "trust": {
+    "title": "La confiance d'entreprises de toutes tailles à travers le monde.",
+    "description": "Nous transformons le mauvais en bon et le bon en Excellent"
+  },
+  "services": {
+    "title": "Gérez votre<br>transformation numérique",
+    "description": "Gérez facilement vos processus numériques en un<br>seul endroit, en économisant temps, ressources et efforts.",
+    "data-title": "Données et IA",
+    "data-desc": "Prenez des décisions intelligentes avec des données<br>claires et une automatisation basée sur l'IA.",
+    "cyber-title": "Cybersécurité",
+    "cyber-desc": "Protégez votre entreprise avec des solutions de sécurité<br>avancées et adaptées.",
+    "fintech-title": "Fintech",
+    "fintech-desc": "Stimulez vos services financiers avec une<br>technologie moderne et sécurisée.",
+    "dev-title": "Développement de systèmes",
+    "dev-desc": "Créez des systèmes sur mesure qui évoluent avec<br>votre entreprise."
+  },
+  "cards": {
+    "data-title": "Données et IA",
+    "data-desc": "Avec une approche centrée sur l'utilisateur, l'objectif était de créer une interface intuitive pour une gestion financière sans effort tout en incorporant des éléments de gamification.",
+    "cyber-title": "Cybersécurité",
+    "cyber-desc": "Nous mettons en œuvre des stratégies complètes de cybersécurité d'entreprise, des architectures de sécurité avancées aux politiques de protection des données assurant la continuité des activités.",
+    "dev-title": "Développement de système",
+    "dev-desc": "L'objectif était de créer une plateforme robuste et évolutive permettant aux entreprises de gérer leurs données efficacement, avec un accent sur la sécurité et la facilité d'utilisation.",
+    "fintech-title": "FinTech",
+    "fintech-desc": "Nous développons des plateformes de paiement et créons des solutions financières personnalisées permettant aux entreprises de gérer des transactions rapidement et en toute sécurité, en mettant l'accent sur l'expérience utilisateur et l'intégration de technologies avancées.",
+    "more": "En savoir plus"
+  },
+  "philosophy": {
+    "title": "Notre Philosophie",
+    "subtitle": "Nous transformons le potentiel numérique<br>en impact réel",
+    "intro": "Chez <strong>LetDem Smart</strong>, nous croyons que la technologie n'est pas une fin en soi, mais un moyen d'atteindre de grandes transformations.<br>Notre vision est claire : que chaque organisation, quelle que soit sa taille ou son secteur, puisse tirer parti des données, de l'intelligence artificielle et de l'innovation pour croître, se protéger et mener le changement.",
+    "features-title": "QU'EST-CE QUI NOUS DIFFÉRENCIE ?",
+    "feature-intro": "<p><strong>Vision stratégique + exécution technique.</strong> Nous ne faisons pas que vous dire quoi faire : nous le faisons avec vous.</p>",
+    "feature1": "<strong>Engagement total.</strong> Chaque client est un partenaire. Votre succès est notre priorité.",
+    "feature2": "<strong>Expertise réelle.</strong> Nous avons aidé des dizaines d'organisations à adopter l'IA, protéger leurs informations et numériser leurs opérations.",
+    "feature3": "<strong>Éthique et confiance.</strong> Nous ne vendons pas du rêve. Nous livrons des solutions qui fonctionnent et dont vous pouvez mesurer les résultats."
+  },
+  "global": {
+    "label": "// PRÉSENCE INTERNATIONALE",
+    "title": "Reconnaissance mondiale<br>et présence globale",
+    "expertise1-title": "Conférenciers internationaux",
+    "expertise1-desc": "Nos experts interviennent dans les plus grands événements internationaux sur la cybersécurité, partageant un savoir de pointe avec la communauté mondiale.",
+    "expertise2-title": "Présence mondiale",
+    "expertise2-desc": "Avec une présence stratégique aux États-Unis, en Espagne, à Singapour et des filiales dans une dizaine de pays, nous offrons des solutions personnalisées avec des normes internationales.",
+    "expertise3-title": "Innovation sectorielle",
+    "expertise3-desc": "Notre plus grande réussite est la création de processus innovants dans des secteurs clés, transformant les industries grâce à des solutions technologiques disruptives.",
+    "stat1": "Pays avec des filiales",
+    "stat2": "Continents",
+    "stat3": "Événements internationaux",
+    "stat4": "Processus innovants"
+  },
+  "testimonials": {
+    "label": "// TÉMOIGNAGES",
+    "title": "Ce que disent nos clients<br>sur leur collaboration avec nous",
+    "t1-text": "LetDem Smart nous a accompagnés depuis la stratégie jusqu'au développement de notre plateforme fintech. Leur connaissance du secteur réglementé et leur approche agile ont fait une grande différence dans le résultat final.",
+    "t1-role": "CEO, fintech de paiements internationaux",
+    "t2-text": "Grâce à l'équipe de LetDem Smart, nous avons mis en place un système d'analyse prédictive qui a réduit nos temps de réponse de plus de 40 %. Aujourd'hui, nous prenons des décisions avec des données en temps réel et en toute confiance.",
+    "t2-role": "COO, entreprise de logistique internationale",
+    "t3-text": "Nous avons déployé MFA, SSO et des politiques de cybersécurité avancées en quelques semaines, pas en mois. LetDem Smart a non seulement accéléré le processus, mais a aussi porté la sécurité de notre infrastructure à des normes d'entreprise.",
+    "t3-role": "CTO, startup technologique en croissance",
+    "t4-text": "Avec l'aide de LetDem Smart, nous avons totalement transformé notre architecture de données. Nous disposons désormais d'un système cloud évolutif et de rapports automatisés qui prenaient auparavant des jours. Un changement total.",
+    "t4-role": "Responsable BI, entreprise du secteur retail",
+    "t5-text": "L'intégration de l'intelligence artificielle générative avec LetDem Smart nous a permis d'automatiser des tâches complexes dans le service client. Notre efficacité a explosé et l'expérience utilisateur s'est nettement améliorée.",
+    "t5-role": "CEO chez Orion Ventures"
+  },
+  "carousel": {
+    "of": "de",
+    "next": "Suivant <i class=\"fas fa-arrow-right\"></i>",
+    "prev": "<i class=\"fas fa-arrow-left\"></i> Précédent"
+  },
+  "footer": {
+    "tagline": "Automatisez votre comptabilité intelligemment",
+    "copy1": "© 2025 LETDEMSMART.",
+    "copy2": "TOUS DROITS RÉSERVÉS.",
+    "product": "PRODUIT",
+    "link": {
+      "home": "Accueil",
+      "services": "Services",
+      "testimonials": "Témoignages",
+      "contact": "Contact"
+    }
+  },
+  "cyber": {
+    "hero-title": "Cybersécurité",
+    "hero-subtitle": "Conseil stratégique en IA, cybersécurité, fintech et<br>développement de systèmes.",
+    "hero-description": "Nous stimulons votre transformation numérique avec des solutions<br>intelligentes, sécurisées et adaptées.",
+    "trust-text": "La confiance d'entreprises de toutes tailles à travers le monde.",
+    "trust-description": "Des petites startups aux grandes<br>multinationales.",
+    "block1-title": "Protection proactive contre les menaces",
+    "block1-desc": "Nous mettons en place une surveillance continue et des systèmes de détection précoce pour anticiper et neutraliser les attaques avant qu'elles n'affectent l'opération.",
+    "block2-title": "Plans de réponse et de récupération",
+    "block2-desc": "Nous développons et testons des protocoles de réponse aux incidents et de récupération des données pour assurer la continuité des activités face à toute éventualité."
+  },
+  "risk": {
+    "title": "Évaluation et gestion des risques",
+    "desc": "Nous identifions les vulnérabilités, évaluons l'impact des menaces et définissons des plans d'atténuation adaptés à votre entreprise.",
+    "benefit1": "Réduisez les risques avant qu'ils ne deviennent des incidents.",
+    "benefit2": "Découvrez les faiblesses avant les attaquants.",
+    "button": "Plus d'informations"
+  },
+  "monitor": {
+    "title": "Surveillance et réponse aux incidents",
+    "desc": "Nous mettons en œuvre des solutions de détection et de réponse (EDR, SIEM) pour maintenir une vigilance continue et agir face aux menaces en temps réel.",
+    "benefit1": "Minimise le temps de réponse et réduit l'impact.",
+    "benefit2": "Renforce la sécurité interne et protège les données critiques.",
+    "button": "Plus d'informations"
+  },
+  "data": {
+    "hero-title": "CONSEIL EN DONNÉES ET\nINTELLIGENCE ARTIFICIELLE",
+    "hero-subtitle": "Stimulez votre entreprise avec des décisions basées sur les données\net des solutions d'IA",
+    "automation-title": "AUTOMATISATION DES PROCESSUS",
+    "automation-desc": "Nous mettons en œuvre des solutions d'IA qui automatisent les tâches répétitives, améliorant l'efficacité opérationnelle et réduisant les erreurs humaines.",
+    "solutions-title": "SOLUTIONS D'IA PERSONNALISÉES",
+    "solutions-desc": "Nous développons et intégrons des outils d'IA adaptés aux besoins spécifiques de votre entreprise, des systèmes de recommandation aux assistants virtuels.",
+    "benefits-title": "Pourquoi mettre en œuvre l'intelligence artificielle dans votre entreprise ?",
+    "benefits-desc": "L'adoption stratégique de solutions basées sur l'IA est bien plus qu'une tendance technologique. Voici quelques bénéfices concrets :",
+    "benefit1-title": "Efficacité opérationnelle accrue",
+    "benefit1-desc": "Automatise les tâches, réduit les erreurs et optimise l'utilisation des ressources.",
+    "benefit2-title": "Décisions intelligentes",
+    "benefit2-desc": "Transformez les données en informations utiles pour prendre de meilleures décisions.",
+    "benefit3-title": "Expérience personnalisée",
+    "benefit3-desc": "Adaptez vos services à chaque client grâce à des systèmes intelligents.",
+    "benefit4-title": "Avantage concurrentiel",
+    "benefit4-desc": "Répondez plus rapidement au marché et améliorez vos processus clés."
+  },
+  "fintech": {
+    "hero-title": "FINTECH",
+    "hero-subtitle": "Projection des bénéfices",
+    "hero-description": "Nous conduisons la transformation financière grâce à des solutions technologiques, stratégiques et réglementaires conçues pour maximiser la compétitivité et l'efficacité.",
+    "service1-title": "Stratégie d'entrée sur le marché Fintech",
+    "service1-desc": "Nous définissons des plans pour lancer des produits financiers numériques, valider les modèles commerciaux et obtenir des licences.",
+    "service2-title": "Optimisation des moyens de paiement et gestion de la fraude",
+    "service2-desc": "Nous analysons et améliorons vos systèmes de paiement, d'encaissement et de détection de la fraude. Bénéfices : augmentez le taux d'acceptation des paiements, réduisez les pertes et renforcez la confiance des clients et partenaires.",
+    "service3-title": "Architecture et technologie Fintech",
+    "service3-desc": "Nous concevons des plateformes cloud évolutives, des microservices et des API pour l'interopérabilité bancaire. Bénéfices : assurez flexibilité, connectivité avec les banques et haute performance dans les environnements numériques.",
+    "service4-title": "Conformité réglementaire et due diligence",
+    "service4-desc": "Nous conseillons sur des réglementations telles que PSD2, Open Banking, KYC et la lutte contre le blanchiment. Bénéfices : garantissez la légalité opérationnelle, protégez votre réputation et préparez-vous aux audits.",
+    "benefits-title": "Bénéfices et mise en œuvre Fintech",
+    "benefits-col1-title": "Bénéfices<br>stratégiques",
+    "benefits-col1-sub": "Pour les startups fintech et les développeurs",
+    "benefit1": "Sécurité accrue",
+    "benefit2": "Scalabilité",
+    "benefit3": "Efficacité des moyens de paiement",
+    "benefits-col2-title": "Bénéfices<br>opérationnels",
+    "benefits-col2-sub": "Pour les entreprises en croissance",
+    "benefit4": "Accélération du time-to-market",
+    "benefit5": "Prise de décision basée sur les données",
+    "benefit6": "Formation et autonomie"
+  },
+  "development": {
+    "hero-title": "Développement et mise en œuvre de<br>systèmes d'entreprise",
+    "hero-subtitle": "Développement de systèmes axé sur les ERP, les architectures cloud, l'infrastructure informatique et les solutions d'entreprise",
+    "benefit1": "Standardisation et automatisation des processus clés.",
+    "benefit2": "Scalabilité technologique adaptée à l'évolution de l'entreprise.",
+    "benefit3": "Meilleur contrôle de l'architecture et de la sécurité du système.",
+    "bottom1-title": "Analyse et documentation exhaustives des exigences",
+    "bottom1-desc": "Avant de commencer le développement, il est essentiel de comprendre et de documenter en détail les besoins de l'entreprise et des utilisateurs. Cela évite les malentendus, réduit les reprises et garantit que le système répond aux attentes réelles.",
+    "bottom2-title": "Conception modulaire et évolutive",
+    "bottom2-desc": "Architecturer le système en modules indépendants facilite la maintenance, améliore la réutilisation des composants et permet une scalabilité technologique alignée sur la croissance de l'entreprise ou les changements futurs.",
+    "services-title": "Services clés",
+    "services-desc": "Nous proposons des solutions complètes allant du développement d'ERP à l'infrastructure informatique et à la sécurité, conçues pour optimiser et protéger votre entreprise.",
+    "service1-title": "Développement et intégration d'ERP",
+    "service1-desc": "Nous créons et mettons en œuvre des systèmes de planification des ressources d'entreprise (ERP) adaptés à vos processus spécifiques : finances, ressources humaines, logistique, ventes et plus encore.",
+    "service1-button": "Contactez-nous",
+    "service2-title": "Systèmes de gestion d'entreprise (CRM, SCM, BI)",
+    "service2-desc": "Nous concevons des solutions intégrées pour la gestion des relations clients, des chaînes d'approvisionnement et l'analyse commerciale.",
+    "service3-title": "Architecture Cloud et DevOps",
+    "service3-desc": "Nous concevons des architectures cloud évolutives avec des stratégies DevOps pour l'automatisation, l'intégration continue et l'optimisation des ressources de l'entreprise.",
+    "service4-title": "Développement d'infrastructures critiques",
+    "service4-desc": "Nous mettons en place des réseaux sécurisés et évolutifs conçus pour supporter des charges critiques et garantir la continuité opérationnelle de votre entreprise."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "description": "Nous transformons les organisations grâce à des stratégies technologiques innovantes. Si vous souhaitez faire passer votre entreprise au niveau supérieur avec des solutions d'IA, de cybersécurité, de fintech ou de développement de systèmes, notre équipe d'experts est prête à collaborer avec vous. Contactez-nous et commencez votre transformation numérique !",
+    "phone": "Téléphone",
+    "email": "Email",
+    "location": "Emplacement",
+    "maps": "Google Maps"
+  },
+  "form": {
+    "title": "Inscription",
+    "name": "Nom",
+    "lastname": "Nom de famille",
+    "email": "Email",
+    "phone": "Téléphone",
+    "submit": "Envoyer"
+  },
+  "portfolio": {
+    "subtitle": "Qui sommes-nous ?",
+    "description1": "Cabinet de conseil spécialisé dans les solutions informatiques\naxées sur la cybersécurité",
+    "description2": "Avec plus de 10 ans d'expérience dans la mise en œuvre de solutions technologiques sécurisées,\nnous sommes spécialistes de la transformation numérique avec la cybersécurité comme pilier fondamental.\nNotre expertise combine innovation technique et vision stratégique des affaires."
+  }
+}
